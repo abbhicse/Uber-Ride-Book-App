@@ -1,0 +1,23 @@
+name: uber-fare
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn
+  - statsmodels
+  - joblib
+  - matplotlib
+  - seaborn
+  - streamlit
+  - mysql-connector-python
+  - sqlalchemy
+  - pyyaml
+  - python-dotenv
+  - pytest
+  - pip
+  - pip:
+      - pmdarima

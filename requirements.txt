@@ -1,0 +1,30 @@
+# Core libraries
+numpy
+pandas
+joblib
+python-dotenv
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Time series
+statsmodels
+pmdarima
+
+# Visualization
+matplotlib
+seaborn
+
+# Streamlit UI
+streamlit
+
+# Database
+mysql-connector-python
+SQLAlchemy
+
+# Testing
+pytest
+
+# YAML Support
+pyyaml
