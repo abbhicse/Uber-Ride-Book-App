@@ -18,6 +18,7 @@ seaborn
 
 # Streamlit UI
 streamlit
+altair==4.2.2
 
 # Database
 mysql-connector-python
